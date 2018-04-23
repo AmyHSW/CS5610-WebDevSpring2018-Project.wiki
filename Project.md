@@ -6,7 +6,7 @@ Nowadays, more and more people will evaluate the product on internet before shop
 
 2.Proposed Solution
 
-We have completed a website for the above problems.  This is a platform for online shoppers’ to share their own reviews for products, and view others’ reviews. In our main page, users can search products using key words, and the result will show all products containing key words ordered by these products’ rating. So that users can view the top-rated products they are interested in easily. Our homepage also provides recommended products for users. Users can have their followers and following lists, which will provide social interaction for them. Finally, we also set the “Business User” role who can post new product.
+We have completed a website for the above problems.  This is a platform for online shoppers’ to share their own reviews for products, and view others’ reviews. In our main page, users can search products using key words, and the result will show all products containing key words ordered by these products’ rating. We use Walmart Open API here so that the user will get the result from both Walmart and our platform's database. So that users can view the top-rated products they are interested in easily. Our homepage also provides recommended products for users. Users can have their followers and following lists, which will provide social interaction for them. Finally, we also set the “Business User” role who can post new product.
 
 3.Potential Users
 
