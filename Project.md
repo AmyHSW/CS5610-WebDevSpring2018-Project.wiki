@@ -30,7 +30,7 @@ Review: Review has foreign key to user and product. It contains summery rating a
 
 We have four roles in platform: admin, business user, reviewer, observer.
 
-Admin: Admin is the administrator of the website, they can manage the other users’ information which includes their followings and reviews. Admin can delete other users. 
+Admin: Admin is the administrator of the website, they can view other users’ information which includes their followings and reviews. Admin can delete other users. 
 
 Business User: Business User is the provider of the products, they could post and edit their products and related information to the website. But they cannot add reviews to the products. They could only see other’s reviews.
 
