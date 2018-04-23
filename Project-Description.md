@@ -10,6 +10,8 @@ RateTheProduct is an online reviewing application that provides a platform to sh
 
 We also provide social interaction in this application. The reviewers in our app can follow influencers who make helpful reviews.
 
+Our project use two 3rd party API: Flickr API and Walmart Open API. The previous one is used to help users upload their profile photos. And the second one provides millions of thousands of products information for users to search.
+
 3.Potential Users
 
 Our website targets the users who are used to search the products and reviews online before shopping. And also, it is a good platform for the people who are eager to be influential by providing high quality reviews for products.
