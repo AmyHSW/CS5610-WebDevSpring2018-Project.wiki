@@ -31,11 +31,11 @@ Our project contains three domain objects: User, Product, Review.
 
 We have 4 roles in this application: Admin, Business User, Reviewer, and Observer.
 
-Admin: Admin is the administrator of the website. They can view all users that exist in the database. Admin can delete any users.
+Admin: Admin is the administrator of the website. They can view all users that exist in the database. Admin can delete any users and any reviews.
 
 Business User: Business Users are the providers of products. They can post and edit their products. (Note that the Business User is not a retailer, there is no way for Business User to provide a link to any retailer website)
 
-Reviewer: Reviewers are the main target users of our application. They can create reviews of products and follow other reviewers who make helpful reviews.
+Reviewer: Reviewers are the main target users of our application. They can create reviews of products and follow other reviewers who make helpful reviews. Note that reviewers can't make multiple reviews to the same product.
 
 Observer: Observers are users who pay close attention to certain products. They can add products to their favorite list. When there are new reviews added to those products, they will see update notification in their profile.
 
